@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YqclPrPm7Sg=",
+  "success": true,
+  "projectFilePath": "/home/slnx/C#/DeepLang/DeepLang/DeepLang.csproj",
+  "expectedPackageFiles": [
+    "/home/slnx/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.11/microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512",
+    "/home/slnx/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.11/microsoft.netcore.app.host.linux-x64.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

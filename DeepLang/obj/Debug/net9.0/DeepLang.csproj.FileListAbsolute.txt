@@ -1,0 +1,14 @@
+/home/slnx/C#/DeepLang/DeepLang/bin/Debug/net9.0/DeepLang
+/home/slnx/C#/DeepLang/DeepLang/bin/Debug/net9.0/DeepLang.deps.json
+/home/slnx/C#/DeepLang/DeepLang/bin/Debug/net9.0/DeepLang.runtimeconfig.json
+/home/slnx/C#/DeepLang/DeepLang/bin/Debug/net9.0/DeepLang.dll
+/home/slnx/C#/DeepLang/DeepLang/bin/Debug/net9.0/DeepLang.pdb
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.GeneratedMSBuildEditorConfig.editorconfig
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.AssemblyInfoInputs.cache
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.AssemblyInfo.cs
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.csproj.CoreCompileInputs.cache
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.dll
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/refint/DeepLang.dll
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.pdb
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/DeepLang.genruntimeconfig.cache
+/home/slnx/C#/DeepLang/DeepLang/obj/Debug/net9.0/ref/DeepLang.dll
