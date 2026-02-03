@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeepLang")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6353ec79b31c01883323e6501614fde5938735b5")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeepLang")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeepLang")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
